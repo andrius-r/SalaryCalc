@@ -8,7 +8,7 @@
     "gulp-crass-minifier": "1.0.0",
     "gulp-rename": "2.0.0",
     "del": "5.1.0",
-    "terser": "4.6.10",
+    "terser": "4.8.2",
     "gulp-minify": "3.1.0"
   }
 }
